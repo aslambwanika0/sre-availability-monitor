@@ -1,0 +1,8 @@
+*.pem
+*.key
+.env*
+*.bak
+__pycache__/
+.DS_Store
+*.zip
+*.log

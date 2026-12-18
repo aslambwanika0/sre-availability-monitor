@@ -1,0 +1,14 @@
+[Unit]
+Description=SRE Availability Monitoring Service
+After=network.target
+
+[Service]
+Type=simple
+User=azureuser
+WorkingDirectory=/home/azureuser/sre-availability-monitor
+ExecStart=/usr/bin/python3 /home/azureuser/sre-availability-monitor/monitor.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
