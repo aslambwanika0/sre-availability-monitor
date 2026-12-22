@@ -94,6 +94,6 @@ sudo systemctl daemon-reload
 
 Deallocate the VM between sessions. For permanent cleanup, review the resource group and delete only dedicated lab resources, including the disk and public IP.
 
-## Assistance
+## AI assistance
 
-ChatGPT provided code and configuration examples for the endpoint server, probes, scheduling, alerts, logging and systemd, helped troubleshoot errors, and prepared documentation and diagrams from the VM results.
+AI tools assisted with implementation, troubleshooting, and documentation.
