@@ -25,6 +25,49 @@ During a simulated orders outage, the monitor logged one alert across 12 consecu
 
 [View test results](docs/results.md) · [Open the architecture diagram](docs/architecture.png)
 
+## Project presentation
+
+Eight slides covering the architecture, monitoring logic, verified healthy baseline, demonstration, engineering trade-offs and OCI production roadmap.
+
+> Slide 6 illustrates a full HTTP server outage. The route-specific `/orders` outage described below is the primary demo and keeps the API and search routes healthy.
+
+<details>
+<summary>View all eight presentation slides</summary>
+
+### 1. HTTP availability monitoring and incident detection
+
+![HTTP availability monitoring and incident detection](docs/presentation/slide-1.png)
+
+### 2. Architecture: two independent services
+
+![Architecture: two independent services](docs/presentation/slide-2.png)
+
+### 3. Technology choices
+
+![Technology choices](docs/presentation/slide-3.png)
+
+### 4. Monitoring logic
+
+![Monitoring logic](docs/presentation/slide-4.png)
+
+### 5. Verified healthy baseline
+
+![Verified healthy baseline](docs/presentation/slide-5.png)
+
+### 6. Three-terminal live demo
+
+![Three-terminal live demo](docs/presentation/slide-6.png)
+
+### 7. Technical defense
+
+![Technical defense](docs/presentation/slide-7.png)
+
+### 8. Production roadmap for OCI
+
+![Production roadmap for OCI](docs/presentation/slide-8.png)
+
+</details>
+
 ## Install on Ubuntu
 
 I used Ubuntu 24.04 ARM64 on Azure with Python 3.12, curl and systemd. Place this repository at `/home/azureuser/sre-availability-monitor`. For another account, adjust User, WorkingDirectory and ExecStart in both service files first. Keep port 8000 on loopback.
